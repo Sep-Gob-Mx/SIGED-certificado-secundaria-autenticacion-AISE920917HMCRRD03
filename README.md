@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-AISE920917HMCRRD03
+AISE920917HMCRRD03
